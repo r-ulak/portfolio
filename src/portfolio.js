@@ -390,10 +390,22 @@ const workExperiences = {
     display: true, //Set it to true to show workExperiences Section
     experience: [
         {
+            role: "Director of Technology",
+            company: "AT&T",
+            companylogo: require("./assets/images/work.png"),
+            date: "Mar 2026 – Present",
+            descBullets: [
+                "Helped launch and scale an AI-first software delivery initiative evaluating how AI can accelerate requirements analysis, solution design, development, testing, and production delivery.",
+                "Led enterprise adoption of AI-powered software engineering capabilities, including AI-assisted defect management, AI-enabled code review, and emerging agentic software development practices, driving a 60% reduction in MTTR, reduced defect leakage, and faster SDLC cycle time.",
+                "Directed quality transformation initiatives to improve release predictability, increase automation adoption, and strengthen engineering accountability across a very large matrix delivery organization.",
+                "Led exploration of knowledge graph and context-engineering architectures to improve AI decision quality and enterprise knowledge retrieval."
+            ]
+        },
+        {
             role: "Director Software Engineer",
             company: "DART",
             companylogo: require("./assets/images/work.png"),
-            date: "Aug 2019 – Present",
+            date: "Aug 2019 – Mar 2026",
             desc: "Demonstrated success in improving code security, achieving PCI compliance, and leading agile practices implementation for enhanced project outcomes.",
             descBullets: [
                 "Implemented cost-saving measures, reducing Azure costs by 40% and adopting a cloud-first approach for legacy app migrations.",
