@@ -454,7 +454,7 @@ const workExperiences = {
             role: "Lead Software Architect Consultant",
             company: "WorldVentures",
             companylogo: require("./assets/images/work.png"),
-            date: "Dec 2012 – Jan 2018",
+            date: "Mar 2016 – Jun 2017",
             desc: "Revamped legacy systems at WorldVentures with microservices and continuous integration, utilizing .NET and Angular, ensuring enhanced efficiency and scalability.",
             descBullets: [
                 "Orchestrated the re-architecture of back-office applications at WorldVentures, introducing a scalable microservices design.",
